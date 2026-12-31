@@ -1,0 +1,34 @@
+# Build outputs & release artifacts
+build/
+dist/
+out/
+obj_cache/
+
+# Binaries & compiled artifacts
+*.apk
+*.aab
+*.so
+*.o
+*.a
+*.dll
+*.exe
+*.dylib
+*.class
+*.dex
+*.flat
+*.zip
+
+# Signing keys & local secrets
+*.keystore
+*.jks
+*.pem
+*.key
+.env
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
